@@ -4,6 +4,8 @@ import { Client, Events, GatewayIntentBits } from "discord.js";
 const app = express();
 const PORT = process.env.PORT || 3000;
 
+const urlMap = new Map();
+
 const client = new Client({
     intents: [
         GatewayIntentBits.Guilds,
