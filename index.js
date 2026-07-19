@@ -1,6 +1,9 @@
 ﻿import express from "express";
 import { Client, Events, GatewayIntentBits } from "discord.js";
 import { nanoid } from "nanoid";
+import dotenv from "dotenv";
+
+dotenv.config();
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -43,6 +46,8 @@ client.on("messageCreate", async (msg) => {
         content: "Hi From Bot 👋",
     });
 });
+
+client.login(process.env.TOKEN);
 
 app.get("/", (req, res) => {
     res.send("Discord URL Shortener is Running 🚀");
