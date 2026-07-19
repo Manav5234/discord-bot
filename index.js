@@ -1,5 +1,6 @@
 ﻿import express from "express";
 import { Client, Events, GatewayIntentBits } from "discord.js";
+import { nanoid } from "nanoid";
 
 const app = express();
 const PORT = process.env.PORT || 3000;
