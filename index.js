@@ -1,5 +1,5 @@
 ﻿import express from "express";
-import { Client, GatewayIntentBits } from "discord.js";
+import { Client, Events, GatewayIntentBits } from "discord.js";
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -10,6 +10,10 @@ const client = new Client({
         GatewayIntentBits.GuildMessages,
         GatewayIntentBits.MessageContent,
     ],
+});
+
+client.once(Events.ClientReady, (readyClient) => {
+    console.log(Logged in as );
 });
 
 app.get("/", (req, res) => {
