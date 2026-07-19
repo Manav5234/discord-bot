@@ -25,6 +25,10 @@ client.on("messageCreate", async (msg) => {
     if (msg.content.startsWith("create")) {
         const url = msg.content.split("create")[1].trim();
 
+        if (!url) {
+            return msg.reply("❌ Please provide a URL.");
+        }
+
         const shortId = nanoid(8);
         urlMap.set(shortId, url);
 
