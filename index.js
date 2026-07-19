@@ -30,6 +30,16 @@ app.get("/", (req, res) => {
     res.send("Discord URL Shortener is Running 🚀");
 });
 
+app.get("/:id", (req, res) => {
+    const originalUrl = urlMap.get(req.params.id);
+
+    if (!originalUrl) {
+        return res.status(404).send("Short URL Not Found");
+    }
+
+    res.redirect(originalUrl);
+});
+
 app.listen(PORT, () => {
     console.log(Express Server Running on http://localhost:);
 });
