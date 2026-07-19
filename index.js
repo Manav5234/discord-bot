@@ -16,6 +16,13 @@ client.once(Events.ClientReady, (readyClient) => {
     console.log(Logged in as );
 });
 
+client.on("messageCreate", async (msg) => {
+    if (msg.author.bot) return;
+    msg.reply({
+        content: "Hi From Bot 👋",
+    });
+});
+
 app.get("/", (req, res) => {
     res.send("Discord URL Shortener is Running 🚀");
 });
