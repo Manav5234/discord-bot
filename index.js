@@ -21,6 +21,20 @@ client.once(Events.ClientReady, (readyClient) => {
 
 client.on("messageCreate", async (msg) => {
     if (msg.author.bot) return;
+
+    if (msg.content.startsWith("create")) {
+        const url = msg.content.split("create")[1].trim();
+
+        const shortId = nanoid(8);
+        urlMap.set(shortId, url);
+
+        const shortUrl = http://localhost:/;
+
+        return msg.reply({
+            content: ✅ Short URL Created!\n,
+        });
+    }
+
     msg.reply({
         content: "Hi From Bot 👋",
     });
