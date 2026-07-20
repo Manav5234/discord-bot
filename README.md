@@ -34,7 +34,7 @@ Create a .env file in the project root:
 | CLIENT_ID | Your bot application ID |
 | PORT | (optional) Server port, defaults to 3000 |
 
-## 🧪 Usage
+## 💻 Usage
 
 In any Discord channel where the bot is present:
 
@@ -58,4 +58,4 @@ discord-bot/
 
 ISC
 
-<!-- commit 5: change setup emoji -->
+<!-- commit 6: change usage emoji -->
