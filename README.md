@@ -44,7 +44,7 @@ create https://github.com/Manav5234/discord-bot
 
 The bot replies with a shortened URL like http://localhost:3000/abc12345. Visiting that link redirects to the original URL.
 
-## 📁 Project Structure
+## 📂 Project Structure
 
 `
 discord-bot/
@@ -58,4 +58,3 @@ discord-bot/
 
 ISC
 
-<!-- commit 6: change usage emoji -->
