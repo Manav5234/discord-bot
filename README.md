@@ -57,3 +57,5 @@ discord-bot/
 ## 📄 License
 
 ISC
+
+<!-- commit 1: add blank line -->
