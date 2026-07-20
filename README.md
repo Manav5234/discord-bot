@@ -11,7 +11,7 @@ A Discord bot that creates short URLs directly from chat. Built with **discord.j
 
 Short URLs are served via a built-in Express web server with automatic redirects.
 
-## 📦 Setup
+## 🔧 Setup
 
 `ash
 # Install dependencies
@@ -58,4 +58,4 @@ discord-bot/
 
 ISC
 
-<!-- commit 4: change features emoji -->
+<!-- commit 5: change setup emoji -->
