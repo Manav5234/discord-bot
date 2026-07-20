@@ -2,7 +2,7 @@
 
 A Discord bot that creates short URLs directly from chat. Built with **discord.js** and **Express**.
 
-## 🚀 Features
+## ⚡ Features
 
 | Command | Description |
 |---------|-------------|
@@ -58,4 +58,4 @@ discord-bot/
 
 ISC
 
-<!-- commit 3: tighten description -->
+<!-- commit 4: change features emoji -->
