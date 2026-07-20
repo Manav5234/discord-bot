@@ -1,4 +1,4 @@
-﻿# 🤖 Discord URL Shortener Bot
+﻿# Discord URL Shortener Bot
 
 A Discord bot that creates short URLs directly from your chat. Built with **discord.js** and **Express**.
 
@@ -58,4 +58,4 @@ discord-bot/
 
 ISC
 
-<!-- commit 1: add blank line -->
+<!-- commit 2: remove robot emoji from title -->
